@@ -4,7 +4,24 @@
       <p>CabraSpace PixInsight repository — FieldDepth3D: the real distances of the stars, clusters, nebulae and galaxies of your own plate-solved images, a 3D view of the field and a time machine for stellar motions.</p>
       <p>Copyright © 2026 Oscar Rodriguez Carballo.</p>
    </description>
-   <platform os="all" arch="noarch" version="1.9.6:1.9.99">
+   <platform os="all" arch="noarch" version="1.9.6.1723:1.9.99">
+      <package fileName="20261210-FieldDepth3D-1.0.8.zip" sha1="2692ac15852cb37bd27b75de07f1adf83418f869" type="script" releaseDate="20261210">
+         <title>FieldDepth3D 1.0.8 — distances and 3D view of your image</title>
+         <remove>
+            src/scripts/CabraSpace/FieldDepth3D
+            doc/scripts/FieldDepth3D
+            doc/scripts/FieldDepth3D_es
+            rsc/icons/script/FieldDepth3D
+         </remove>
+         <description>
+            <p>FieldDepth3D places every star, cluster, nebula and galaxy of a plate-solved image at its real distance and shows the field in 3D: fly-throughs, a time machine for stellar motions, the Galaxy in 3D and video export (AVI; MP4 only with an ffmpeg the user chooses). Stars from PixInsight&apos;s local Gaia DR4 database (build 1723 or later) or Gaia DR3 database if installed; otherwise Gaia DR3 online.</p>
+            <p>Menu: Script &gt; CabraSpace &gt; FieldDepth3D. Requires an astrometric solution (ImageSolver).</p>
+            <p>Network: it queries public astronomical servers over HTTPS with the image coordinates only (Gaia DR3 and VizieR at the CDS, its IDIA and CfA mirrors, GAVO and ESA; SIMBAD at the CDS and its Harvard mirror; Wikidata, Wikipedia and Aladin Lite; Zenodo; and, the first time they are needed, Baumgardt&apos;s globular cluster table at people.smp.uq.edu.au and Mamajek&apos;s colour table at www.pas.rochester.edu). If automatic plate solving fails, the ImageSolver dialog it opens can, at the user&apos;s request, ask the Sesame name resolver (cdsweb.u-strasbg.fr or its mirror vizier.cfa.harvard.edu), use the VizieR server chosen there (vizier.cds.unistra.fr, vizier.cfa.harvard.edu, vizier.iucaa.in, vizier.inasan.ru or vizier.idia.ac.za) and open cds.unistra.fr. No image data is ever uploaded and no personal data is sent. Downloads are validated and cached, sealed with SHA-256, outside the PixInsight installation. Full details in the script documentation (button ?).</p>
+            <p>Copyright © 2026 Oscar Rodriguez Carballo.</p>
+         </description>
+      </package>
+   </platform>
+   <platform os="all" arch="noarch" version="1.9.6:1.9.6.1722">
       <package fileName="20261208-FieldDepth3D-1.0.7.zip" sha1="2b6f8b9cfed9277d882f53b3a64fe9450268e53b" type="script" releaseDate="20261208">
          <title>FieldDepth3D 1.0.7 — distances and 3D view of your image</title>
          <remove>
@@ -22,4 +39,4 @@
       </package>
    </platform>
 </xri>
-<Signature developerId="CabraSpace" timestamp="2026-12-08T07:33:59.646Z" encoding="Base64">vOXOxsxhkJQN79rc7/MYkb+FgYIdJy6eRjilbgHuf+qq/pj4cRVJBfrfu32tXTdnyrdOtuhkVhKD7TKn0cwgCA==</Signature>
+<Signature developerId="CabraSpace" timestamp="2026-12-10T12:42:19.946Z" encoding="Base64">JwhTjbg6IafG7LTkBpCdU3FPdicejrA4AZ0EHIZ9qL3TL2ytlJjrFVr5tgxc2IUFMi0mHXnRLwKj5uEs7KFuCg==</Signature>

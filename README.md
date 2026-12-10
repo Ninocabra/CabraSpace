@@ -17,9 +17,10 @@
 
 ## Requirements
 
-- PixInsight 1.9.6 or later.
+- PixInsight 1.9.6 build 1723 or later.
+- PixInsight 1.9.6 up to build 1722: the repository offers FieldDepth3D 1.0.7.
 - A plate-solved image (astrometric solution). If the image has none, FieldDepth3D calls ImageSolver.
-- PixInsight's Gaia DR3 database: recommended, not required. Without it (since version 1.0.7), FieldDepth3D downloads the Gaia DR3 stars of the field over the Internet.
+- PixInsight's Gaia database (Gaia DR4 from version 1.0.8, PixInsight build 1723 or later; otherwise Gaia DR3): recommended, not required. Without it (since version 1.0.7), FieldDepth3D downloads the Gaia DR3 stars of the field over the Internet.
 - Internet connection: needed without the local Gaia database; otherwise optional, but it improves the results. Public astronomical catalogues are queried over HTTPS with the image coordinates only; no image data is ever uploaded.
 - Tested on Windows.
 
@@ -33,8 +34,9 @@ FieldDepth3D is code-signed by CabraSpace, a Certified PixInsight Developer.
 
 ## This repository
 
-This address is a PixInsight update repository: PixInsight reads `updates.xri` and the package file; this page and the `media/` folder are only for people. Package (release 20261208):
+This address is a PixInsight update repository: PixInsight reads `updates.xri` and the package files; this page and the `media/` folder are only for people. Packages (release 20261210):
 
+- **FieldDepth3D** 1.0.8 — `20261210-FieldDepth3D-1.0.8.zip` (sha1 `2692ac15852cb37bd27b75de07f1adf83418f869`)
 - **FieldDepth3D** 1.0.7 — `20261208-FieldDepth3D-1.0.7.zip` (sha1 `2b6f8b9cfed9277d882f53b3a64fe9450268e53b`)
 
 Copyright © 2026 Oscar Rodriguez Carballo.
@@ -47,9 +49,10 @@ Instalación: en PixInsight, **Resources > Updates > Manage Repositories** → *
 
 Requisitos:
 
-- PixInsight 1.9.6 o posterior.
+- PixInsight 1.9.6 build 1723 o posterior.
+- PixInsight 1.9.6 hasta la build 1722: el repositorio ofrece FieldDepth3D 1.0.7.
 - Una imagen con solución astrométrica (si no la tiene, FieldDepth3D llama a ImageSolver).
-- La base de datos Gaia DR3 de PixInsight: recomendada, no obligatoria. Sin ella (desde la versión 1.0.7), FieldDepth3D descarga por Internet las estrellas Gaia DR3 del campo.
+- La base de datos Gaia de PixInsight (Gaia DR4 desde la versión 1.0.8, con la build 1723 o posterior; si no, Gaia DR3): recomendada, no obligatoria. Sin ella (desde la versión 1.0.7), FieldDepth3D descarga por Internet las estrellas Gaia DR3 del campo.
 - Internet: necesario sin la base Gaia local; con ella, opcional, pero mejora el resultado (solo se envían las coordenadas de la imagen, nunca la imagen).
 - Probado en Windows.
 
