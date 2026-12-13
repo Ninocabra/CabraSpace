@@ -4,6 +4,8 @@
 
 **FieldDepth3D places every star, cluster, nebula and galaxy of your plate-solved image at its real distance and lets you fly through the field in 3D, inside PixInsight.**
 
+Video: [English](https://youtu.be/u212wN5NVGk) · [Español](https://youtu.be/gPXh-GqJ0Bs)
+
 ## Install
 
 1. In PixInsight, open **Resources > Updates > Manage Repositories**, click **Add** and paste this address:
@@ -44,6 +46,8 @@ Copyright © 2026 Oscar Rodriguez Carballo.
 ## En español
 
 **FieldDepth3D sitúa cada estrella, cúmulo, nebulosa y galaxia de tu imagen astrométricamente resuelta a su distancia real y te deja volar por el campo en 3D, dentro de PixInsight.**
+
+Vídeo: [en español](https://youtu.be/gPXh-GqJ0Bs) · [en inglés](https://youtu.be/u212wN5NVGk)
 
 Instalación: en PixInsight, **Resources > Updates > Manage Repositories** → **Add** → pega la dirección de arriba → **Resources > Updates > Check for Updates** → reinicia PixInsight → **Script > CabraSpace > FieldDepth3D**.
 
