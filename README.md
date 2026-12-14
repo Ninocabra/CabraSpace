@@ -17,6 +17,8 @@ Video: [English](https://youtu.be/u212wN5NVGk) · [Español](https://youtu.be/gP
 2. Run **Resources > Updates > Check for Updates**, install the package and restart PixInsight.
 3. Open your image and run **Script > CabraSpace > FieldDepth3D**.
 
+If **CabraSpace** does not appear in the **Script** menu after restarting, open **Script > Feature Scripts…**, click **Add**, select the `src/scripts/CabraSpace` folder of your PixInsight installation (on Windows, usually `C:\Program Files\PixInsight\src\scripts\CabraSpace`) and click **Done**.
+
 ## Requirements
 
 - PixInsight 1.9.6 build 1723 or later.
@@ -50,6 +52,8 @@ Copyright © 2026 Oscar Rodriguez Carballo.
 Vídeo: [en español](https://youtu.be/gPXh-GqJ0Bs) · [en inglés](https://youtu.be/u212wN5NVGk)
 
 Instalación: en PixInsight, **Resources > Updates > Manage Repositories** → **Add** → pega la dirección de arriba → **Resources > Updates > Check for Updates** → reinicia PixInsight → **Script > CabraSpace > FieldDepth3D**.
+
+Si tras reiniciar no aparece **CabraSpace** en el menú **Script**: **Script > Feature Scripts…** → **Add** → elige la carpeta `src/scripts/CabraSpace` de tu instalación de PixInsight (en Windows, normalmente `C:\Program Files\PixInsight\src\scripts\CabraSpace`) → **Done**.
 
 Requisitos:
 
