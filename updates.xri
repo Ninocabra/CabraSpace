@@ -5,8 +5,8 @@
       <p>Copyright © 2026 Oscar Rodriguez Carballo.</p>
    </description>
    <platform os="all" arch="noarch" version="1.9.6.1723:1.9.99">
-      <package fileName="20261210-FieldDepth3D-1.0.8.zip" sha1="2692ac15852cb37bd27b75de07f1adf83418f869" type="script" releaseDate="20261210">
-         <title>FieldDepth3D 1.0.8 — distances and 3D view of your image</title>
+      <package fileName="20261215-FieldDepth3D-1.0.9.zip" sha1="71b469a243205f62998699e54b8fb4981ce75468" type="script" releaseDate="20261215">
+         <title>FieldDepth3D 1.0.9 — distances and 3D view of your image</title>
          <remove>
             src/scripts/CabraSpace/FieldDepth3D
             doc/scripts/FieldDepth3D
@@ -39,4 +39,4 @@
       </package>
    </platform>
 </xri>
-<Signature developerId="CabraSpace" timestamp="2026-12-10T12:42:19.946Z" encoding="Base64">JwhTjbg6IafG7LTkBpCdU3FPdicejrA4AZ0EHIZ9qL3TL2ytlJjrFVr5tgxc2IUFMi0mHXnRLwKj5uEs7KFuCg==</Signature>
+<Signature developerId="CabraSpace" timestamp="2026-12-15T15:17:12.885Z" encoding="Base64">9+oJv1OWqOh0FxRqG4irZUJBdZhvA7L2tf672MGBjLtCRUD4/FuZWv63ZVSJl5hjdF280ZxEz0GlC3v3jS/sBQ==</Signature>
